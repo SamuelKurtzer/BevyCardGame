@@ -3,6 +3,10 @@ use std::time::Duration;
 mod cards;
 use cards::{CardValue, Cards};
 
+mod game_state;
+mod game_events;
+
+
 use bevy::{
     color::palettes::css::WHITE, prelude::*, time::common_conditions::on_timer,
     window::WindowResolution,
